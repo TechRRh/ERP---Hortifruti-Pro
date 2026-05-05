@@ -1,0 +1,10 @@
+node_modules
+**/node_modules
+database/*.db
+database/*.db-shm
+database/*.db-wal
+backend/.env
+frontend/dist
+.git
+*.md
+.gitignore

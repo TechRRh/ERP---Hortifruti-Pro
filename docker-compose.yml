@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    ports:
+      - "4000:4000"
+    volumes:
+      - ./database:/app/database
+    environment:
+      JWT_SECRET: ${JWT_SECRET:-altere_o_segredo_em_producao}
+      PORT: 4000
